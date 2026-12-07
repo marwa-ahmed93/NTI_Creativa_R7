@@ -1,0 +1,126 @@
+/* body{
+    background-color: rgb(224, 149, 50);
+}
+h2{
+    text-align: center;
+    color: rgb(24, 167, 47);
+} */
+
+
+
+/* .item{
+    color: blue;
+    text-align: center;
+}
+.item-color{
+    color: red;
+} */
+
+/* div{
+
+} */
+
+/****************************************************/
+/* default value 
+1-background-color: transparent;
+2-width: 100%;
+3-height: auto;
+4-color: black;
+
+*/
+
+.parent{
+    /* background-color: teal;
+    height: 300px;
+    width: 300px; */
+
+}
+
+.item{
+    /* width: 50%;
+    height: 100px;
+    background-color: tomato; */
+/* background-color: tomato;  */
+width: 32.3%; 
+text-align: center;
+display: inline-block;
+
+}
+.item img{
+    width: 90%;
+}
+.parent h1{
+    text-align: center;
+}
+.parent span{
+    color: blue;
+}
+/* a{
+    display: block;
+    background-color: red;
+    width: 50%;
+}
+p{
+    background-color: teal;
+    display: inline-block;
+    width: 50%;
+} */
+
+
+
+
+/*********************** border **********************************/
+/*
+style
+width
+color
+*/
+
+.border{
+    background-color: blue;
+    width: 300px;
+    height: 300px;
+    /* border-color: green;
+    border-style: solid;
+    border-width: 11px; */
+    /* border: red solid 10px; */
+    /* border-bottom: 10px solid teal;
+    border-top: 10px dotted orange;
+    border-left:  dashed yellowgreen 10px; */
+    /* border-radius: 50%; */
+
+    border-top-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+}
+
+
+
+
+
+/*******************fonts **************************************/
+/*
+1-font-size : 16px  => 100%  vector
+2-font-weight : 100 ---- 900  default =>400
+3- font-style: normal;
+*/
+
+
+@font-face {
+    font-family: Roboto;
+    src: url(Roboto-VariableFont_wdth\,wght.ttf);
+}
+
+.font{
+
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+
+     font-family:Roboto ;
+
+}
+.h-f{
+    text-align: center;
+      font-family: "Playfair Display", serif;
+}

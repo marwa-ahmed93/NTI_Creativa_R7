@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <!----  heading    -->
+    
+    <!-- <h1>Lorem ipsum dolor sit.</h1> -->
+    <!-- <h2>Lorem ipsum dolor sit.</h2>
+    <h3>Lorem ipsum dolor sit.</h3>
+    <h4>Lorem ipsum dolor sit.</h4>
+    <h5>Lorem ipsum dolor sit.</h5>
+    <h6>Lorem ipsum dolor sit.</h6> -->
+
+    <a href="about.html">About Page</a>
+    <h1 style="text-align: center; color: red;">Web Design And Development</h1>  <!--- seo -->
+<hr>
+    <h2 style="background-color: #6dd;">Web Design</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Velit, pariatur!</p>
+
+    <h2>Web Development</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit, pariatur!</p>
+
+
+
+<!----------------  tags type  ---------------------------------------------->
+<!---  
+  1-nested tag    
+  2-empty tag     <hr>   <br>   attribute
+  -->
+
+
+<a target="_blank" href="https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%B2%D9%88%D9%8A%D9%84">
+<img  src="img/images.jpeg" alt="dr/ahmed zewail">
+</a>
+<hr>
+<!----------------------- List ----------------------------------->
+   <!---  list => ol ul dl  ---->
+
+   <ul type="square">
+     <li>HTML</li>
+     <li>
+        CSS
+        <ul>
+            <li>Padding</li>
+            <li>margin</li>
+            <li>float</li>
+            <li>border</li>
+        </ul>
+
+     </li>
+     <li>HTML</li>
+     <li>PHP</li>
+   </ul>
+
+   <hr>
+
+   <ol type="i" start="3">
+     <li>HTML</li>
+     <li>
+        CSS
+        <ul>
+            <li>Padding</li>
+            <li>margin</li>
+            <li>float</li>
+            <li>border</li>
+        </ul>
+
+     </li>
+     <li>HTML</li>
+     <li>PHP</li>
+    </ol>
+
+<hr>
+
+<dl>
+    <dt>HTML</dt>
+    <dd>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium dolore necessitatibus fuga?</dd>
+</dl>
+
+<hr>
+
+<!---------------------  Table ------------------------------------------->
+
+<table border="1">
+  <thead style="background-color: blanchedalmond; color: brown;">
+        <th colspan="2">name</th>
+        
+        <th>age</th>
+        <th>title</th>
+    </thead>
+
+      <tbody style="background-color: tomato; color: white;">
+          <tr>
+        <td>ahmed</td>
+        <td rowspan="2">mail</td>
+        <td>25</td>
+        <td>doctor</td>
+    </tr>
+
+        <tr>
+        <td>mohamed</td>
+      
+        <td>20</td>
+        <td>engineer</td>
+    </tr>
+      </tbody>
+
+  
+
+</table>
+
+
+<!------------------------ style attribute  ---------------------------------------------------->
+
+<!--------------------------- color =>RGB hexa decimal =>16 ------------------------------------------->
+
+<!----  0123456789abcdef
+R     G        B
+ff    ff      ff   => white   fff
+00   00        00  => black   000
+ff   00        00   => red    f00 
+
+----------->
+<hr>
+<hr>
+
+
+
+<!---------------------------- forms ------------------------------------------------------->
+<!--  
+int x = 5 ;
+1-type   int
+2- name   x 
+3-value   5
+-->
+
+<form>
+
+    <label for="">User Name:</label>
+<input type="text" name="username" required placeholder="enter name"><span>*</span>
+<br>
+<br>
+
+   <label for="">User email:</label>
+<input type="email" name="email" placeholder="enter email">
+<br>
+<br>
+
+   <label for="">User password:</label>
+<input type="password" name="password" placeholder="enter password">
+<br>
+<br>
+
+   <label for="">User Age:</label>
+<input type="number" name="age" placeholder="enter Age">
+<br>
+<br>
+
+
+   <label for="">User birthdate:</label>
+<input type="datetime-local" name="birthdate" placeholder="enter birthdate">
+<br>
+<br>
+
+
+   <label for="">User birthdate:</label>
+<input type="tel" name="birthdate" placeholder="enter birthdate">
+<br>
+<br>
+
+
+   <label for="">User birthdate:</label>
+<input type="color" name="birthdate" placeholder="enter birthdate">
+<br>
+<br>
+
+
+   <label for="">User birthdate:</label>
+<input type="file" name="birthdate" placeholder="enter birthdate">
+<br>
+<br>
+
+
+
+
+<!----   
+radio 
+checkbox
+-->
+
+<input type="radio" name="gender" value="mail"><label for="">Mail</label>
+<input type="radio" name="gender" value="femail"><label for="">femail</label>
+
+
+
+
+<br>
+<br>
+
+<input type="checkbox" name="tec" value="html" id=""><label for="">HTML</label>
+<input type="checkbox" name="tec" value="css" id=""><label for="">css</label>
+<input type="checkbox" name="tec" value="js" id=""><label for="">js</label>
+<input type="checkbox" name="tec" value="php" id=""><label for="">php</label>
+
+
+<br>
+<br>
+
+
+<select name="country" id="">
+    <option value="cairo">Egypt</option>
+    <option value="china">China</option>
+    <option value="landon">landon</option>
+</select>
+
+
+<br>
+<br>
+
+<textarea rows="10"  cols="40" name="feedback" id=""></textarea>
+
+
+
+
+
+<br>
+<br>
+
+
+<button type="submit">login</button>
+</form>
+
+<br>
+<br>
+
+<!------------- formatting----------------------------->
+
+Lorem ipsum <b>dolor</b> sit <u>amet</u>   price after sale  <del>10$</del>  <mark> 5$ </mark> consectetur adipisicing elit. Sunt, perspiciatis.
+10 <sup>2</sup>     H <sub>2</sub> O
+<br>
+<br>
+
+
+
+<!----------------------------media => video audio iframe  --------------------------------------------->
+<!----  audio  -->
+<audio controls muted autoplay loop>
+    <source src="img/001.mp3">
+</audio>
+
+
+
+<!----  video  -->
+<video width="400" controls muted autoplay loop>
+    <source src="img/WhatsApp Video 2024-05-04 at 6.33.40 PM.mp4">
+</video>
+
+
+<!------- iframe -------->
+<!-- <iframe width="560" height="315" src="https://www.youtube.com/embed/qfPUMV9J5yw?si=ajGAYQ-_aB3Y46Ne" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
+
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27477.70261977695!2d31.480217599999992!3d30.585651199999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f7f11df48a84e5%3A0xa501720cbe242d27!2z2YXYs9iq2LTZgdmKINin2YTYqtmK2LPZitixINin2YTYr9mI2YTZig!5e0!3m2!1sar!2seg!4v1796635025500!5m2!1sar!2seg" 
+width="600" height="450"
+ style="border:0;" allowfullscreen=""
+  loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+
+
+
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3434.729523324188!2d31.487193625618588!3d30.585179992751215!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f7f053e8ae6503%3A0x2b59066223de56cf!2z2YPZhNmK2Kkg2KfZhNi52YTZiNmFINis2KfZhdi52Kkg2KfZhNiy2YLYp9iy2YrZgg!5e0!3m2!1sar!2seg!4v1796635141612!5m2!1sar!2seg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+
