@@ -1,0 +1,40 @@
+
+
+@media screen and (min-width: 1200px) {
+    .item{
+        width: 25%;
+    }
+}
+
+@media screen and (max-width:1199px) and (min-width:992px) {
+       .item{
+        width: 25%;
+    }
+}
+@media screen and (max-width:991px) and (min-width:768px) {
+       .item{
+        width: 50%;
+    }
+    .item img{
+        width: 80%;
+    }
+}
+
+
+@media screen and (max-width:767px) and (min-width:600px) {
+       .item{
+        width: 100%;
+    }
+    .item img{
+        width: 80%;
+    }
+}
+
+@media screen and (max-width:599px) {
+    body{
+        background-color: teal;
+    }
+    .item{
+        width: 100%;
+    }
+}

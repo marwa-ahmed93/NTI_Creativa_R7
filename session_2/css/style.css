@@ -1,0 +1,181 @@
+*{
+     box-sizing: border-box;
+}
+
+
+/****************************/
+/*spacing   => margin && padding*/
+
+.marg{
+    width: 300px;
+    height: 300px;
+    background-color: blueviolet;
+    /* margin-top: 100px;
+    margin-left: 100px;
+    margin-bottom: 100px;
+    margin-right: 100px; */
+
+   /*  top  right  bottom left              */
+    /* margin: 100px 120px 20px 50px   ; */
+
+
+    margin: 100px auto;
+     
+    /* padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px; */
+    padding: 20px;
+    text-align: center;
+}
+
+
+
+
+
+/****************** background img ************************************/
+/*
+background-size: 100% 100%;
+background-size: cover;
+*/
+
+
+.back-img{
+width: 700px;
+height: 750px;
+/* background-color: aqua; */
+border: 3px solid rebeccapurple;
+
+/* background-image: url(../images/bgs.jpg);
+background-size: cover;
+background-position: center  center;
+background-attachment: fixed; */
+/* background-color: tomato;
+
+background-image: url(../images/taxi.png) , url(../images/images.jpg);
+background-repeat: repeat-x , repeat-y;
+background-position: center  center; */
+
+}
+.back-img p{
+    color: #fff;
+    font-size: 20px;
+}
+
+
+
+/************************* float **********************************************/
+
+.our-item{
+    /* background-color: teal; */
+    width: 90%;
+    margin: 50px auto;
+}
+
+.item{
+    
+    width: calc(100% / 4);
+    text-align: center;
+    padding: 10px;
+    /* display: inline-block; */
+    float: left;
+
+   
+  
+   
+}
+.inner-item{
+background-color: rgb(221, 212, 211);
+padding: 10px;
+border-radius: 20px;
+}
+.item img{
+    border-radius: 50%;
+}
+.item h2{
+    color: rgb(71, 68, 68);
+    font-family: 'Times New Roman', Times, serif;
+
+}
+.item .line{
+    width: 35%;
+    height: 4px;
+    background-color: gray;
+    margin: auto;
+}
+.item p{
+    color: gray;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.clr{
+    clear: both;
+}
+
+.test{
+    width: 200px;
+    height: 200px;
+    background-color: tan;
+    margin: 50px;
+    padding: 10px;
+    /* padding: 10px; */
+    /* border: 2px solid red; */
+}
+.test p{
+    background-color: blue;
+}
+
+
+
+
+
+/************************** media query   RWD ******************************************/
+
+
+
+/*
+  600> xsm
+  600 >sm >768
+ 768 > md > 992
+ 992 > lg > 1200
+xlg > 1200
+*/
+
+
+@media screen and (min-width: 1200px) {
+    .item{
+        width: 25%;
+    }
+}
+
+@media screen and (max-width:1199px) and (min-width:992px) {
+       .item{
+        width: 25%;
+    }
+}
+@media screen and (max-width:991px) and (min-width:768px) {
+       .item{
+        width: 50%;
+    }
+    .item img{
+        width: 80%;
+    }
+}
+
+
+@media screen and (max-width:767px) and (min-width:600px) {
+       .item{
+        width: 100%;
+    }
+    .item img{
+        width: 80%;
+    }
+}
+
+@media screen and (max-width:599px) {
+    body{
+        background-color: teal;
+    }
+    .item{
+        width: 100%;
+    }
+}

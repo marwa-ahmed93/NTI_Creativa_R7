@@ -1,0 +1,211 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/******** position  ***********************************************/
+/*
+-- position: static;   default value
+--  position: absolute;
+--    position: relative;
+--  position: fixed;
+-- position: sticky;
+*/
+.pos{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    /* position: absolute;
+    bottom: 0; */
+    /* position: absolute;
+    bottom: 0;
+    right: 0; */
+    /* position: relative;
+    top: 50px;
+    left: 50px; */
+   position: fixed;
+    right: 5px;
+
+}
+/* .pos:hover{
+     top: 0;
+    left: 0;
+}  */
+.parent{
+    width: 300px;
+    height: 300px;
+    background-color: tomato;
+    position: relative;
+}
+
+.container{
+    width: 500px;
+    height: 500px;
+    background-color: teal;
+    position: relative;
+}
+
+
+ul{
+    background-color: gray;
+    list-style-type: none;
+    overflow: hidden;
+    /* position: fixed;
+    top: 0;
+    width: 100%; */
+}
+ul li{
+    float: left;
+    font-size: 20px;
+    padding: 20px;
+    color: #ce2323;
+}
+.clr{
+    clear: both;
+}
+
+h2{
+    text-align: center;
+    background-color: aqua;
+    position: sticky;
+    top: 0;
+}
+
+
+.one{
+    width: 150px;
+    height: 150px;
+    background-color: blue;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    z-index: 10;
+}
+
+.two{
+    width: 150px;
+    height: 150px;
+    background-color: rgb(99, 192, 12);
+      position: absolute;
+    top: 120px;
+    left: 120px;
+    z-index: 20;
+}
+
+.three{
+    width: 150px;
+    height: 150px;
+    background-color: rgb(199, 52, 120);
+      position: absolute;
+    top: 140px;
+    left: 140px;
+    z-index:222222222222222;
+}
+
+
+
+
+
+
+/*************  overflow *******************************/
+/*
+overflow: hidden;
+  overflow: scroll;
+*/
+.ovr{
+    width: 400px;
+    height: 400px;
+    background-color: blue;
+    /* border: .3px solid red; */
+    /* overflow: auto; */
+    /* padding: 0.2px; */
+    overflow: hidden;
+}
+.chil{
+width: 150px;
+height: 150px;
+background-color: red;
+margin-top: 50px;
+}
+
+
+ 
+/******************* hidden element ***************************************/
+/*
+--visibility: visible; default
+--display: block;  default
+--opacity: 1;   0---1
+*/
+.hidd{
+width: 100px;
+height: 100px;
+background-color: rgba(255 , 0 , 0 , 0.5);
+/* visibility: hidden; */
+/* display: none; */
+/* opacity: 0.4; */
+}
+
+
+/*
+color 
+--hexadecimal
+-- rgb   ( 0-255  ,  0-255   ,  0-255   )
+-- rgba   ( 0-255  ,  0-255   ,  0-255  , 0-1  )
+*/
+
+
+
+/**********************************************************************/
+
+.header{
+    background-image: url(../images/hero-bg\ \(1\).jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+    position: relative;
+}
+
+.layer{
+    background-color: rgba(0 , 0 , 0 , 0.7);
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.caption{
+    /* background-color: #ce2323; */
+    width: 40%;
+    text-align: center;
+    color: #fff;
+    margin: 200px auto;
+}
+.caption p{
+    padding-bottom: 20px;
+}
+.caption a{
+    
+text-decoration: none;
+color: #ce2323;
+font-size: 20px;
+border: 3px solid black;
+padding: 8px 30px;
+border-radius: 30px;
+}
+
+#about{
+    height: 800px;
+    background-color: #ce2323;
+}
+
+#Content{
+    height: 800px;
+    background-color: #8123ce;
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
