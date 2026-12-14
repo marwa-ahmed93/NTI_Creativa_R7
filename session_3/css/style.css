@@ -1,0 +1,359 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+
+
+/*************** transition  **************************/
+
+.hov{
+    width: 300px;
+    height: 300px;
+    background-color: blue !important;
+    transition: all 2s 1s;
+    /* transition-property: all;
+    transition-duration: 2s;
+    transition-delay: 1s;
+    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1); */
+}
+.hov:hover{
+    /* background-color: tomato;
+    border-radius: 50%;
+    width: 200px;
+    height: 200px; */
+}
+.hov{
+    background-color: tan !important;
+}
+
+
+
+/************** transform  ****************************/
+/*
+   transform: rotateY(180deg);
+   transform: translate(100px);
+     transform: scale(0.8 , 0.8);
+        transform: scale(0.8);
+*/
+
+.trans{
+    width: 200px;
+    height: 200px;
+    background-color: blueviolet;
+    margin: 30px;
+    transition: all 1s;
+}
+.trans:hover{
+    transform:rotateY(180deg)  translate(100px)  scale(0.8)  skewX(45deg);
+}
+
+html{
+    /* font-size: 20px;    1rem = 20px */
+}
+
+/* .parent{
+    font-size: 30px;
+} */
+.rem{
+    width: 10em;
+    height: 10em;
+    background-color: aqua;
+
+}
+
+
+@media (max-width:750px){
+    html{
+        font-size: 15px;
+    }
+}
+
+
+
+
+
+/************** css combinators   *******************************************/
+/*
+
+descendant selector (space)
+child selector (>)  , the combinator selector selects all the that are direct children o
+adjacent sibling selector (+)
+general sibling selector (~)
+*/
+
+
+
+/* .combinators > p{
+color: red;
+font-size: 20px;
+} */
+
+/* .combinators + p{
+color: red;
+font-size: 20px;
+} */
+
+/* .combinators ~ p{
+color: red;
+font-size: 20px;
+} */
+
+/* .combinators{
+    width: 300px;
+    height: 300px;
+    background-color: brown;
+    padding: 30px;
+}
+.combinators p{
+    background-color: aqua;
+    padding: inherit;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+/****************************** flex-box  ********************************/
+/*
+display:inline-block
+float: left;  
+
+--parent   
+    display: flex;
+    flex-wrap: nowrap
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center; 
+    align-content: space-evenly;
+
+
+ --children  
+ 
+ 
+
+*/
+
+.parent{
+    margin: 30px;
+    height: 100vh;
+    /* background-color: teal; */
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    /* flex-flow: row wrap; */
+    /* justify-content: center;
+  align-items: center; */
+
+  /* align-content: space-evenly; */
+  gap: 30px;
+}
+.item{
+    padding: 10px;
+    border-radius: 20px;
+    background-color: tan;
+    width:33.3%;
+    height: 220px;
+    text-align: center;
+  
+}
+.item img{
+    width: 80%;
+    border-radius: inherit;
+}
+.clr{
+    clear: both;
+}
+
+nav{
+    background-color: rgba(0 , 0 , 0 , 0.5);
+}
+nav ul {
+list-style-type: none;
+display: flex;
+padding: 10px;
+}
+nav ul li{
+    padding: 10px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: red;
+    font-size: 20px;
+}
+
+
+@media (max-width:750px){
+    nav ul{
+        flex-direction: column;
+    }
+    nav ul li{
+        border-bottom: 3px solid rgb(10, 7, 7);
+    }
+}
+
+
+
+/*
+flex-grow 
+
+0+0+2+1+2 => 5  
+ 500 /5 =>   100
+
+ 2*100 => 200 
+ 1*100 => 100 
+ 2*100 => 200
+
+
+*/
+
+
+
+
+.parent-two{
+    background-color: blue;
+    margin: 30px;
+    height: 50px;
+    display: flex;
+
+    width: 500px;
+}
+.one{
+background-color: red;
+width: 200px;
+/* order: 0; */
+/* flex-grow: 0; */
+flex-shrink: 1;
+}
+.two{
+background-color: rgb(0, 255, 13);
+width: 200px;
+/* order: 4; */
+/* flex-grow: 0; */
+flex-shrink: 1;
+}
+
+
+.three{
+background-color: rgb(186, 15, 192);
+width: 200px;
+/* order: -1; */
+/* flex-grow: 2; */
+flex-shrink: 3;
+}
+
+
+.four{
+background-color: rgb(26, 153, 170);
+width: 200px;
+/* order: 1; */
+/* flex-grow: 1; */
+flex-shrink: 1;
+}
+
+.five{
+background-color: rgb(16, 172, 24);
+width: 200px;
+/* order: 0; */
+/* flex-grow: 2; */
+flex-shrink: 2;
+}
+
+
+
+
+
+
+
+/******************** after before******************************************/
+
+.add-cont{
+    text-align: center;
+    position: relative;
+}
+
+.add-cont::after{
+  content: "";
+  background-color: aqua;
+  width: 45%;
+ height: 3px;
+  position: absolute;
+  top: 50%;
+  right: 5px;
+}
+.add-cont::before{
+  content: "";
+  background-color: aqua;
+  width: 45%;
+ height: 3px;
+  position: absolute;
+  top: 50%;
+  left: 5px;
+}
+/********************************************/
+.cont{
+    border: 5px solid teal;
+    width: 18%;
+    padding: 30px 20px;
+    text-align: center;
+    margin: 20px;
+    position: relative;
+}
+.cont::after{
+    content: "";
+    width: 30px;
+    height: 30px;
+    background-color: #fff;
+    position: absolute;
+    top: 80%;
+    left: 18px;
+}
+
+
+.cont::before{
+    content: "";
+    width: 5px;
+    height: 30px;
+    background-color: teal;
+    position: absolute;
+    top: 80%;
+    left: 26px;
+    z-index: 99999999;
+}
+
+
+
+
+
+
+
+
+/************************************************************************/
+/* i{
+    color: rgb(128, 87, 0);
+    border-radius: 50%;
+    padding: 10px;
+    background-color: blanchedalmond;
+} */
+
+
+.icon{
+    width: 50px;
+    height: 50px;
+    background-color: bisque;
+    margin: 30px;
+    border-radius: 50%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
