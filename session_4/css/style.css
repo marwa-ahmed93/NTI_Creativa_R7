@@ -1,0 +1,531 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.5.15,
+* Autoprefixer: v10.5.0
+* Browsers: last 4 version
+*/
+
+*{
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.item-p{
+    margin: 30px;
+    
+    display: -webkit-box;
+    
+    display: -ms-flexbox;
+    
+    display: flex;
+    gap: 20px;
+}
+
+.item-c{
+    background-color: aquamarine;
+    width: 25%;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.image{
+    width: 90%;
+     border: 3px solid tan;
+     margin: auto;
+      overflow: hidden;
+      border-radius: inherit;
+}
+.item-c img{
+    width:100%;
+    border-radius: inherit;
+          display: block;
+
+}
+.item-c:hover img{
+   -webkit-transform: scale(1.2 , 1.2);
+       -ms-transform: scale(1.2 , 1.2);
+           transform: scale(1.2 , 1.2);
+}
+
+
+
+
+/********************* variables  **************************************/
+
+
+
+
+
+html{
+    --main-color: rgb(209, 186, 56);
+    --badeel:red ;
+    --second-color:tomato ;
+    --main-padding:10px ;
+    --main-font-size:18px ;
+}
+
+:root{
+    --main-color: teal;
+    --badeel:red ;
+    --second-color:tomato ;
+    --main-padding:10px ;
+    --main-font-size:18px ;
+}
+
+
+.container{
+    background-color: var(--main-color , var(--badeel , yellow)) ;
+    width: 300px;
+    height: 300px;
+    padding: var(--main-padding);
+    font-size: var(--main-font-size);
+}
+
+.parent-v{
+    background-color: var(--second-color);
+    width: 150px;
+    height: 170px;
+    padding: inherit;
+    text-align: center;
+}
+
+
+
+nav{
+    background-color: rgba(0, 0, 0, 0.5);
+}
+nav ul{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    list-style-type: none;
+    padding: 15px;
+}
+nav ul li {
+    padding: 8px;
+}
+nav ul li a{
+    text-decoration: none;
+    font-size: var(--main-font-size);
+    color: beige;
+}
+
+nav ul li a{
+    color: red;
+}
+
+
+
+
+
+/*******************************************************/
+
+.anim{
+    width: 300px;
+    height: 300px;
+    background-color: tan;
+    -webkit-animation-name: coloring;
+            animation-name: coloring;
+    -webkit-animation-duration: 3s;
+            animation-duration: 3s;
+    -webkit-animation-direction: alternate;
+            animation-direction: alternate;
+    -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+}
+
+
+@-webkit-keyframes coloring {
+    0%{background-color: aqua;}
+    50%{background-color: tomato;}
+    100%{background-color: red;}
+}
+
+
+@keyframes coloring {
+    0%{background-color: aqua;}
+    50%{background-color: tomato;}
+    100%{background-color: red;}
+}
+
+
+
+/****************************/
+
+.header{
+    height: 100vh;
+    background-image: url(../images/shutterstock_277750193.jpg);
+    background-size: cover;
+    background-position: center center;
+     -webkit-animation-name: slider;
+             animation-name: slider;
+     -webkit-animation-duration: 3s;
+             animation-duration: 3s;
+     -webkit-animation-iteration-count: infinite;
+             animation-iteration-count: infinite;
+
+}
+@-webkit-keyframes slider {
+    0%{    background-image: url(../images/shutterstock_277750193.jpg);
+      width: 0;
+      height: 0;
+    }
+50%{
+        background-image: url(../images/business-2.jpg);
+         width: 100%;
+      height: 100vh;
+
+}
+100%{
+        background-image: url(../images/bgs.jpg);
+   width: 0;
+      height: 0;
+}
+
+}
+@keyframes slider {
+    0%{    background-image: url(../images/shutterstock_277750193.jpg);
+      width: 0;
+      height: 0;
+    }
+50%{
+        background-image: url(../images/business-2.jpg);
+         width: 100%;
+      height: 100vh;
+
+}
+100%{
+        background-image: url(../images/bgs.jpg);
+   width: 0;
+      height: 0;
+}
+
+}
+
+
+/***************************/
+.taxi{
+    /* transform: rotateY(180deg); */
+    -webkit-animation-name: move;
+            animation-name: move;
+    -webkit-animation-duration: 2s;
+            animation-duration: 2s;
+    /* position: relative; */
+}
+/*  */
+/* @keyframes move {
+ 0%{top: 0; left: 0;  transform: rotateY(180deg);}
+ 50%{top: 0; left: 800px; transform: rotateY(180deg);}
+ 51%{top: 0; left: 800px; transform: rotateY(0);}
+ 100%{top: 0; left: 0; transform: rotateY(0)}
+
+} */
+
+
+/* @keyframes move {
+ 0%{transform: translateX(0) rotateY(180deg);}
+ 50%{ transform: translateX(800px) rotateY(180deg);}
+ 51%{transform:  translateX(800px) rotateY(0);}
+ 100%{transform:  translateX(0) rotateY(0)}
+
+} */
+
+
+
+
+/**************************************************/
+
+/* .type{
+    text-align: center;
+}
+
+.type::after{
+    content:  " | ";
+    animation-name:typed ;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes typed {
+    0%{  content:  " | "; }
+    5%{  content:  " |D "; }
+    10%{  content:  " |De "; }
+    15%{  content:  " |Des "; }
+    20%{  content:  " |Desi "; }
+    25%{  content:  " |Desi "; }
+    30%{  content:  " |Desig "; }
+    35%{  content:  " |Design "; }
+    40%{  content:  " |Desig "; }
+    45%{  content:  " |Desi "; }
+    50%{  content:  " |Des "; }
+    55%{  content:  " |De "; }
+    60%{  content:  " |D "; }
+    65%{  content:  " | "; }
+    70%{  content:  " |D "; }
+    75%{  content:  " |De "; }
+    80%{  content:  " |Dev "; }
+    85%{  content:  " |Devl "; }
+    90%{  content:  " |Devlo "; }
+    95%{  content:  " |Devlop "; }
+    100%{  content:  " |Devlopm "; }
+ 
+} */
+
+
+
+
+/***********************    css nesting  *********************************/
+
+/* .nesting{
+  
+    &:hover{
+        background-color: blue;
+    }
+
+
+    background-color: orangered;
+    width: 300px;
+    height: 300px;
+    padding: 10px;
+
+.item-n{
+    background-color: antiquewhite;
+    text-align: center;
+    padding: inherit;
+
+    h2{
+        color: cadetblue;
+    }
+    p{
+color: gray;
+font-size: 18px;
+    }
+}
+
+} */
+
+
+
+
+/*************************************/
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: bisque;
+    margin: 30px auto;
+
+    /* box-shadow: 8px 9px 10px 10px gray; */
+
+
+    -webkit-box-shadow: -4px 15px 73px 13px rgba(79,68,68,0.75);
+
+
+            box-shadow: -4px 15px 73px 13px rgba(79,68,68,0.75);
+}
+
+
+.text-s{
+    text-align: center;
+    /* text-shadow: 5px 20px 1px gray; */
+
+    text-shadow: 20px 31px 4px rgba(134,125,125,0.6);
+}
+
+
+
+
+
+
+/************************** header  *****************************************************/
+
+#header{
+    height: 100vh;
+    /* background-image: linear-gradient(45deg, rgba(163, 126, 126 , 0.3) 30% , rgba(0, 128, 0 , 0.3)  30% , rgb(255, 255, 0 , 0.3)) ,url(../images/business-2.jpg) ;
+    background-size: cover;
+    background-position: center center; */
+
+    /* background-image: linear-gradient(orange , yellow , teal);
+      background-size: cover;
+    background-position: center center;  */
+
+
+/* 
+    background: #34e89e;  /* fallback for old browsers */
+/* background: -webkit-linear-gradient(to right, #0f3443, #34e89e);  /* Chrome 10-25, Safari 5.1-6 */
+/* background: linear-gradient(to right, #0f3443, #34e89e); W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+/* 
+background-image: radial-gradient(red , yellow  , green); */
+
+
+}
+
+
+
+/* 
+.trans{
+    background-color: teal;
+    width: 200px;
+    height: 200px;
+
+     transition: all 5s;
+
+
+}
+.trans:hover{
+    background-color: orange;
+    
+   
+} */
+
+
+
+
+
+/***************  css Grid **********************************************/
+/*
+display:inline-block
+float
+flex-box 
+
+css grid
+*/
+.parent-grid{
+border: 4px solid red;
+height: 80vh;
+display: grid;
+/* grid-template-columns:  repeat(2, auto);
+grid-template-rows: 100px ;
+grid-auto-rows: 100px; */
+
+
+
+
+grid-template-areas:  
+"item1 item2 item2 item2 item2 item3"
+"item1 item4  item4 item5 item5 item6"
+"item1 item7  item7 item8 item8 item6"
+;
+
+gap: 15px;
+
+/* justify-content: space-evenly; */
+/* align-content: center; */
+
+justify-items: center;
+align-items: center;
+
+}
+.one{
+    background-color: aquamarine;
+    /* width: 50%; */
+    grid-area: item1;
+    /* margin: auto; */
+}
+
+.two{
+    background-color: rgb(207, 226, 34);
+    grid-area: item2;
+}
+
+.three{
+    background-color: rgb(170, 35, 118);
+    grid-area: item3;
+}
+
+.four{
+    background-color: rgb(193, 127, 255);
+     grid-area: item4;
+}
+
+.five{
+    background-color: rgb(9, 172, 91);
+     grid-area: item5;
+}
+
+.six{
+    background-color: rgb(226, 16, 16);
+     grid-area: item6;
+}
+
+.item7{
+    background-color: rgb(20, 250, 16);
+     grid-area: item7;
+}
+
+.item8{
+    background-color: rgb(81, 9, 197);
+     grid-area: item8;
+}
+
+
+@media (max-width:750px){
+    .parent-grid{
+        grid-template-areas:  
+        "item1"
+        "item2"
+        "item3"
+        "item4"
+        "item5"
+        "item6"
+        "item7"
+        "item8"
+        ;
+
+    }
+}
+
+
+
+
+
+
+
+
+
+.parent {
+    border: 4px solid tan;
+    height: 80vh;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 8px;
+}
+    
+.div1 {
+    grid-column: span 3 / span 3;
+    background-color: blue;
+}
+
+.div2 {
+    grid-row: span 2 / span 2;
+    grid-row-start: 2;
+        background-color: blue;
+}
+
+.div3 {
+    grid-column: span 2 / span 2;
+    grid-row-start: 2;
+        background-color: blue;
+}
+
+.div4 {
+    grid-column-start: 2;
+    grid-row-start: 3;
+        background-color: blue;
+}
+
+.div5 {
+    grid-column-start: 3;
+    grid-row-start: 3;
+        background-color: blue;
+}
+
+.div6 {
+    grid-column: span 3 / span 3;
+    grid-row-start: 4;
+        background-color: blue;
+}
+        
